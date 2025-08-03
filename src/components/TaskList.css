@@ -1,0 +1,85 @@
+.notepad {
+  background-color: #f8f9fa;
+  padding: 20px;
+  max-width: 400px;
+  margin: 30px auto;
+  border-radius: 10px;
+  box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.notepad h2 {
+  color: #333;
+  margin-bottom: 16px;
+}
+
+.notepad input {
+  margin-right: 10px;
+  padding: 8px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px 0 0 6px;
+  outline: none;
+  gap: 10px;
+
+}
+
+.notepad button {
+  display: inline;
+  padding: 11px 14px;
+  font-size: 17px;
+  font-weight: bold;
+  background-color: #4dabf7;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.notepad ul {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 15px;
+  text-align: left;
+}
+
+.notepad li {
+  background-color: #e3f2fd;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.notepad li.completed {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.notepad button.remove {
+  background: transparent;
+  border: none;
+  color: red;
+  font-size: 1rem;
+  cursor: pointer;
+}
+body.dark .notepad {
+  background-color: #1e1e2f;
+  color: #ddd;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+}
+
+body.dark .notepad button {
+  background-color: #444;
+  color: #eee;
+}
+
+body.dark .notepad input {
+  background-color: #333;
+  color: #fff;
+  border-color: #666;
+}

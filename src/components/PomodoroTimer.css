@@ -1,0 +1,87 @@
+.clock {
+  background-color: #c5e4f3;
+  padding: 20px;
+  max-width: 400px;
+  margin: 30px auto;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.time {
+  font-size: 60px;
+  background-color: #74c0fc;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  color: white;
+  font-weight: bold;
+}
+
+.startBtn {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.reset {
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+.start{
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.start {
+  background-color: #4dabf7;
+  color: white;
+}
+
+.reset {
+  background-color: #e03131;
+  color: white;
+}
+
+.today-day {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #333;
+  font-weight: 600;
+}
+
+.status-message {
+  margin-top: 12px;
+  font-size: 16px;
+  min-height: 24px;
+  color: #444;
+}
+body.dark .clock {
+  background-color: #1e1e2f;
+  color: #eee;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+}
+
+body.dark .time {
+  background-color: #2d2d3f;
+  color: #fff;
+}
+
+body.dark .start {
+  background-color: #4dabf7;
+  color: #fff;
+}
+
+body.dark .reset {
+  background-color: #e03131;
+  color: white;
+}
