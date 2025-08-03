@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Pomodoro/static/css/main.8cba8e71.css",
+    "main.js": "/Pomodoro/static/js/main.ed7e0d71.js",
+    "index.html": "/Pomodoro/index.html",
+    "main.8cba8e71.css.map": "/Pomodoro/static/css/main.8cba8e71.css.map",
+    "main.ed7e0d71.js.map": "/Pomodoro/static/js/main.ed7e0d71.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8cba8e71.css",
+    "static/js/main.ed7e0d71.js"
+  ]
+}
